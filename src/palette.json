@@ -1,0 +1,372 @@
+[
+ {
+  "id": 7,
+  "slug": "07-brass",
+  "name": "Satin brass",
+  "kind": "Metal",
+  "region": [
+   9761,
+   3627,
+   232,
+   45
+  ],
+  "center": [
+   1743,
+   644
+  ],
+  "repeat": 1.5,
+  "depth": 0.00065,
+  "note": "Parallel polish lines stretch the reflection along the direction of machining. Fine wear interrupts the satin finish.",
+  "tag": "brass",
+  "swatches": [
+   [
+    87,
+    44,
+    9
+   ],
+   [
+    103,
+    51,
+    13
+   ],
+   [
+    128,
+    64,
+    22
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "04-tile",
+  "name": "Lagoon zellige",
+  "kind": "Ceramic",
+  "region": [
+   3270,
+   3975,
+   261,
+   153
+  ],
+  "center": [
+   600,
+   715
+  ],
+  "repeat": 1.5,
+  "depth": 0.012,
+  "note": "Each hand-cut square has a slightly different tilt and glaze depth. Exposed grout interrupts the reflections.",
+  "tag": "tile",
+  "swatches": [
+   [
+    80,
+    85,
+    74
+   ],
+   [
+    105,
+    114,
+    114
+   ],
+   [
+    135,
+    145,
+    146
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "slug": "10-walnut",
+  "name": "Oiled walnut",
+  "kind": "Timber",
+  "region": [
+   1955,
+   4324,
+   567,
+   181
+  ],
+  "center": [
+   395,
+   779
+  ],
+  "repeat": 1.5,
+  "depth": 0.0019,
+  "note": "Warm heartwood and thin latewood lines bend around a slow knot. The grain opens into darker elongated pores.",
+  "tag": "walnut",
+  "swatches": [
+   [
+    67,
+    48,
+    37
+   ],
+   [
+    93,
+    69,
+    56
+   ],
+   [
+    169,
+    143,
+    129
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "slug": "13-terry",
+  "name": "Ivory terry",
+  "kind": "Fibre",
+  "region": [
+   1414,
+   4094,
+   663,
+   176
+  ],
+  "center": [
+   308,
+   738
+  ],
+  "repeat": 1.5,
+  "depth": 0.008,
+  "note": "Tiny open cotton loops lean in different directions across a warm ivory backing. A soft grazing sheen lifts their tips.",
+  "tag": "terry",
+  "swatches": [
+   [
+    77,
+    63,
+    53
+   ],
+   [
+    177,
+    177,
+    183
+   ],
+   [
+    192,
+    191,
+    198
+   ]
+  ]
+ },
+ {
+  "id": 1,
+  "slug": "01-marble",
+  "name": "Rosso breccia",
+  "kind": "Stone",
+  "region": [
+   8217,
+   4720,
+   601,
+   442
+  ],
+  "center": [
+   1503,
+   872
+  ],
+  "repeat": 1.5,
+  "depth": 0.0024,
+  "note": "Pale calcite threads split the oxblood stone into angular islands. The polished veins carry almost no relief.",
+  "tag": "marble",
+  "swatches": [
+   [
+    72,
+    49,
+    39
+   ],
+   [
+    113,
+    70,
+    57
+   ],
+   [
+    181,
+    140,
+    121
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "03-oxide",
+  "name": "Verdigris",
+  "kind": "Metal",
+  "region": [
+   8721,
+   2085,
+   385,
+   1190
+  ],
+  "center": [
+   1573,
+   473
+  ],
+  "repeat": 1.5,
+  "depth": 0.0038,
+  "note": "Islands of bare copper show through blue-green corrosion. The oxidized layer is rougher and less metallic.",
+  "tag": "oxide",
+  "swatches": [
+   [
+    45,
+    57,
+    44
+   ],
+   [
+    83,
+    93,
+    79
+   ],
+   [
+    93,
+    106,
+    93
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "02-hammer",
+  "name": "Planished copper",
+  "kind": "Metal",
+  "region": [
+   8987,
+   4142,
+   703,
+   351
+  ],
+  "center": [
+   1648,
+   762
+  ],
+  "repeat": 1.5,
+  "depth": 0.01,
+  "note": "Overlapping blows dish the surface. A rolled lip catches a different highlight from the floor of each dent.",
+  "tag": "hammer",
+  "swatches": [
+   [
+    41,
+    17,
+    7
+   ],
+   [
+    68,
+    31,
+    14
+   ],
+   [
+    135,
+    76,
+    51
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "11-basket",
+  "name": "Basket willow",
+  "kind": "Fibre",
+  "region": [
+   2114,
+   4885,
+   442,
+   419
+  ],
+  "center": [
+   412,
+   899
+  ],
+  "repeat": 1.5,
+  "depth": 0.02,
+  "note": "Flat warm cane travels over and under the vertical stakes. Deep contact shadows separate the crossings.",
+  "tag": "basket",
+  "swatches": [
+   [
+    26,
+    15,
+    5
+   ],
+   [
+    46,
+    28,
+    14
+   ],
+   [
+    72,
+    46,
+    28
+   ]
+  ]
+ },
+ {
+  "id": 15,
+  "slug": "15-wetrock",
+  "name": "Waterline basalt",
+  "kind": "Stone",
+  "region": [
+   2114,
+   3046,
+   533,
+   470
+  ],
+  "center": [
+   420,
+   579
+  ],
+  "repeat": 1.5,
+  "depth": 0.028,
+  "note": "Polished ridges and broken shelves appear under a patchy film of water. The dry recesses remain granular.",
+  "tag": "wetrock",
+  "swatches": [
+   [
+    12,
+    13,
+    12
+   ],
+   [
+    25,
+    25,
+    22
+   ],
+   [
+    60,
+    60,
+    60
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "slug": "09-glass",
+  "name": "Reeded glass",
+  "kind": "Optical",
+  "region": [
+   7327,
+   2289,
+   578,
+   714
+  ],
+  "center": [
+   1344,
+   467
+  ],
+  "repeat": 1.5,
+  "depth": 0.009,
+  "note": "Parallel lens ridges bend the light. The wash of warm color comes mostly from the room behind the panel.",
+  "tag": "glass",
+  "swatches": [
+   [
+    52,
+    45,
+    34
+   ],
+   [
+    98,
+    81,
+    66
+   ],
+   [
+    131,
+    106,
+    90
+   ]
+  ]
+ }
+]

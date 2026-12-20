@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+.ruff_cache/
+cache/
+output/
+reference/
+materials/
+.DS_Store
+._*
+*.mp4
+*.zip
+.env
+.env.*

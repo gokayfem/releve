@@ -1,0 +1,28 @@
+{
+  "name": "releve",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A hand-keyed ballet turn rendered with ten Caldera materials in WebGL 2.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gokayfem/releve.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "player": "node tools/player.cjs",
+    "preview": "bash tools/prepare.sh && MATERIALS=assets/preview FRAMES=output/proof WIDTH=1280 HEIGHT=720 node tools/render.cjs '[60,180,300,420,540,660,780,900,1020,1140]'",
+    "materials": "python3 tools/materials.py",
+    "film": "bash tools/film.sh"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}
