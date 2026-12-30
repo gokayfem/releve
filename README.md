@@ -68,3 +68,25 @@ Reorder the ten entries in [the palette](src/palette.json), keeping each ID with
 Built with [Nightglass Kestrel](https://github.com/kevintngo/nightglass-kestrel), [Shader Skills](https://github.com/gokayfem/shader-skills), [Caldera](https://github.com/gokayfem/caldera), Three.js and MakeHuman data.
 
 [MIT](LICENSE) covers the original project code. The source footage in the film and preview GIF remains subject to the [Pexels license](https://www.pexels.com/license/). See [credits and third-party notices](CREDITS.md).
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026releve,
+  author       = {Gökay Aydoğan},
+  title        = {{Relevé}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/releve}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/releve}
+}
+```
+
+</details>
